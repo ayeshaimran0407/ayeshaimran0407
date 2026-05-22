@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ayesha Imran! 👋
 
-<!--
-**ayeshaimran0407/ayeshaimran0407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Bachelor of Science in Artificial Intelligence student at **NIIT (NASTP Institute of Information Technology)**. I am currently focused on building a strong foundation in software engineering, cybersecurity, and AI-driven solutions.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack & Skills
+- **Languages:** Python, C++
+- **Security & Tools:** Kali Linux, Networking Basics
+- **Fields of Interest:** Artificial Intelligence, Information Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+- **DSA OEL:** Implementation of data structures to solve complex algorithmic problems.
+- **InfoSec OEL:** Practical application of security auditing using Kali Linux.
+
+---
+*Always learning, always building.*
